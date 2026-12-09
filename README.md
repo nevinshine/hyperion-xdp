@@ -2,7 +2,7 @@
 
 ### Experimental XDP Enforcement & AF_XDP Queue-Lifecycle Research
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Kernel-eBPF%20%2F%20XDP-orange?style=for-the-badge&logo=linux](https://img.shields.io/badge/Kernel-eBPF%20%2F%20XDP-orange?style=for-the-badge\&logo=linux)" />   \<img src="[https://img.shields.io/badge/Network-AF__XDP-blueviolet?style=for-the-badge](https://img.shields.io/badge/Network-AF__XDP-blueviolet?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Telemetry-Prometheus-00b894?style=for-the-badge](https://img.shields.io/badge/Telemetry-Prometheus-00b894?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-Research%20Prototype-yellow?style=for-the-badge](https://img.shields.io/badge/Status-Research%20Prototype-yellow?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/License-MIT-green?style=for-the-badge](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)" /> \</p>
+<p align="center">   <img src="https://img.shields.io/badge/Kernel-eBPF%20%2F%20XDP-orange?style=for-the-badge&logo=linux" />   <img src="https://img.shields.io/badge/Network-AF__XDP-blueviolet?style=for-the-badge" />   <img src="https://img.shields.io/badge/Telemetry-Prometheus-00b894?style=for-the-badge" />   <img src="https://img.shields.io/badge/Status-Research%20Prototype-yellow?style=for-the-badge" />   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" /> </p>
 
 Hyperion XDP is an experimental eBPF/XDP dataplane and AF_XDP userspace controller for studying early packet filtering, userspace packet inspection, telemetry, congestion handling, and network-queue lifecycle behavior.
 
@@ -617,7 +617,7 @@ See [LICENSE](LICENSE) for the full license text.
 
 ---
 
-\<p align="center">
-&#x20; \<b>Hyperion XDP\</b>\<br>
-&#x20; \<em>Exploring the boundary between eBPF dataplanes, userspace packet processing, and NIC queue lifecycle.\</em>
-\</p>
+<p align="center">
+  <b>Hyperion XDP</b><br>
+  <em>Exploring the boundary between eBPF dataplanes, userspace packet processing, and NIC queue lifecycle.</em>
+</p>
